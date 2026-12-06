@@ -18,3 +18,6 @@ xcuserdata/
 *.xcuserstate
 .tmp_frames/
 __pycache__/
+
+# Local signing secrets
+signing/

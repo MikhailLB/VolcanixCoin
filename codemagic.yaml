@@ -4,13 +4,14 @@ workflows:
     max_build_duration: 60
     instance_type: mac_mini_m2
     integrations:
-      # Name of the App Store Connect API key in Codemagic: Team settings > Integrations > Developer Portal.
-      app_store_connect: Volcanix ASC Key
+      app_store_connect: codemagic
     environment:
-      ios_signing:
-        distribution_type: app_store
-        bundle_identifier: com.studio.volcanixcoins
+      groups:
+        # Codemagic > App settings > Environment variables, group "appstore_credentials":
+        # CERTIFICATE_PRIVATE_KEY (secure) – RSA key used to create/fetch the distribution certificate.
+        - appstore_credentials
       vars:
+        BUNDLE_ID: com.studio.volcanixcoins
         APP_STORE_APPLE_ID: 6842197460
         XCODE_PROJECT: VolcanixCoins.xcodeproj
         XCODE_SCHEME: VolcanixCoins
@@ -37,8 +38,8 @@ workflows:
           bash rust_core/build_ios.sh
       - name: Set build number
         script: |
-          LATEST=$(app-store-connect get-latest-testflight-build-number "$APP_STORE_APPLE_ID" || echo 0)
-          BUILD_NUMBER=$((LATEST + 1))
+          LATEST=$(app-store-connect get-latest-build-number "$APP_STORE_APPLE_ID" || echo 0)
+          BUILD_NUMBER=$((${LATEST:-0} + 1))
           echo "Build number: $BUILD_NUMBER"
           sed -i '' "s/CURRENT_PROJECT_VERSION: \"[0-9]*\"/CURRENT_PROJECT_VERSION: \"$BUILD_NUMBER\"/" project.yml
       - name: Generate Xcode project (XcodeGen)
@@ -47,6 +48,12 @@ workflows:
           xcodegen generate
       - name: Set up code signing
         script: |
+          keychain initialize
+          app-store-connect fetch-signing-files "$BUNDLE_ID" \
+            --type IOS_APP_STORE \
+            --certificate-key=@env:CERTIFICATE_PRIVATE_KEY \
+            --create
+          keychain add-certificates
           xcode-project use-profiles
       - name: Build IPA
         script: |
