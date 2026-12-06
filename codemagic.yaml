@@ -61,5 +61,6 @@ workflows:
     publishing:
       app_store_connect:
         auth: integration
-        submit_to_testflight: true
+        # Upload only: the build appears in App Store Connect and is attached to a version manually.
+        submit_to_testflight: false
         submit_to_app_store: false
