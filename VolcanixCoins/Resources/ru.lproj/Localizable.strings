@@ -1,0 +1,187 @@
+/* Volcanix Coins - Русский */
+
+"loading_status" = "Разогреваем вулканические барабаны...";
+"loading_subtitle" = "Volcanic Slots & Coin Rewards";
+
+/* Предупреждение о раннем доступе и вреде азартных игр */
+"disclaimer_badge" = "РАННИЙ ДОСТУП • СИМУЛЯТОР 18+";
+"disclaimer_title" = "Важное предупреждение об ответственной игре";
+"disclaimer_point_1_title" = "Азартные игры — это опасно";
+"disclaimer_point_1_body" = "Реальные азартные игры несут серьёзные финансовые и психологические риски, вызывают зависимость и никогда не должны рассматриваться как способ заработка.";
+"disclaimer_point_2_title" = "Симулятор против реальной зависимости";
+"disclaimer_point_2_body" = "Volcanix Coins — это безопасный симулятор на виртуальные монеты, созданный чтобы помочь людям избавиться от тяги к реальным азартным играм. Все монеты, джекпоты и награды виртуальны и не имеют денежной ценности. В игре нет реальных ставок, призов и вывода средств.";
+"disclaimer_point_3_title" = "Версия раннего доступа";
+"disclaimer_point_3_body" = "Игра находится в раннем доступе (Early Access). Баланс, уровни прогрессии и визуальные эффекты активно дорабатываются.";
+"disclaimer_checkbox" = "Мне исполнилось 18 лет, и я понимаю, что это бесплатный симулятор без игры на реальные деньги.";
+"disclaimer_accept_btn" = "Понятно, продолжить";
+
+/* Главное меню */
+"menu_play_levels" = "20 УРОВНЕЙ";
+"menu_free_play" = "СВОБОДНАЯ ИГРА";
+"menu_shop" = "МАГАЗИН";
+"menu_odds" = "ВЕРОЯТНОСТИ";
+"menu_settings" = "НАСТРОЙКИ";
+"menu_rank_format" = "РАНГ %d / %d";
+"menu_virtual_only" = "ТОЛЬКО ВИРТУАЛЬНЫЕ МОНЕТЫ • 18+";
+
+/* Карта 20 уровней */
+"levels_title" = "ВУЛКАНИЧЕСКАЯ ЭКСПЕДИЦИЯ";
+"levels_subtitle" = "Пройди все 20 уровней и собери монеты";
+"levels_goal_format" = "Цель: %@";
+"levels_spins_format" = "%d спинов";
+"levels_reward_format" = "+%@ награда";
+"levels_completed_badge" = "ПРОЙДЕН";
+"levels_locked_badge" = "ЗАКРЫТ";
+"levels_back" = "МЕНЮ";
+
+/* Слот Coin Volcano */
+"game_level_tag" = "УР. %d";
+"game_free_tag" = "СВОБ.";
+"game_goal_label" = "ЦЕЛЬ";
+"game_spins_label" = "СПИНЫ";
+"game_bet_label" = "СТАВКА";
+"game_win_label" = "ВЫИГРЫШ";
+"game_balance_label" = "МОНЕТЫ";
+"game_spin_btn" = "СПИН";
+"game_respin_btn" = "РЕСПИН";
+"game_auto_btn" = "АВТО";
+"game_buy_bonus" = "КУПИТЬ БОНУС";
+"game_buy_ultra" = "УЛЬТРА БОНУС";
+"game_bonus_banner" = "БОНУС HOLD & WIN";
+"game_ultra_banner" = "УЛЬТРА БОНУС ВУЛКАНА";
+"game_respins_left" = "РЕСПИНЫ: %d";
+"game_volcano_meter" = "ШКАЛА ВУЛКАНА";
+"game_middle_row_hint" = "3 символа в среднем ряду запускают бонусную игру";
+"game_refill_btn" = "+ МОНЕТЫ";
+"game_rules_btn" = "ПРАВИЛА";
+"splash_mult_hint" = "Ячейки множителей";
+"splash_tap_to_start" = "НАЖМИТЕ В ЛЮБОМ МЕСТЕ ДЛЯ СТАРТА!";
+"game_total_win" = "ОБЩИЙ ВЫИГРЫШ";
+
+/* Символы и джекпоты */
+"sym_empty" = "Пустая ячейка";
+"sym_gold_coin" = "Золотая монета (1x–4x)";
+"sym_sticky_coin" = "Липкая монета (5x–9x)";
+"sym_mini_jackpot" = "Джекпот MINI (10x)";
+"sym_minor_jackpot" = "Джекпот MINOR (20x)";
+"sym_major_jackpot" = "Джекпот MAJOR (50x)";
+"sym_grand_jackpot" = "Джекпот GRAND (500x)";
+"sym_mystery" = "Символ Mystery";
+"sym_mystery_jackpot" = "Mystery Джекпот";
+"sym_coin_collect" = "Сбор монет (Collect)";
+
+/* Оверлеи уровня */
+"overlay_goal_reached" = "Цель достигнута: %@ монет";
+"overlay_reward_earned" = "Награда уровня: +%@ монет";
+"overlay_goal_missed" = "Собрано %@ из %@ монет";
+"overlay_next_level" = "ДАЛЕЕ";
+"overlay_restart" = "ЗАНОВО";
+"overlay_menu" = "МЕНЮ";
+"overlay_all_cleared" = "ВСЕ 20 УРОВНЕЙ ПРОЙДЕНЫ!";
+
+/* Магазин за выигранные монеты */
+"shop_title" = "МАГАЗИН ВУЛКАНА";
+"shop_subtitle" = "Покупки только за выигранные виртуальные монеты";
+"shop_tab_upgrades" = "УЛУЧШЕНИЯ (20 УР.)";
+"shop_tab_themes" = "ТЕМЫ";
+"shop_vault_title" = "Бесплатное хранилище монет";
+"shop_vault_desc" = "Закончились монеты? Пополни виртуальный баланс бесплатно в любой момент.";
+"shop_vault_claim" = "ЗАБРАТЬ +%@";
+"shop_tier_format" = "Ур. %d / %d";
+"shop_maxed" = "МАКС. УРОВЕНЬ";
+"shop_buy_btn" = "УЛУЧШИТЬ";
+"shop_owned" = "КУПЛЕНО";
+"shop_equipped" = "ВЫБРАНО";
+"shop_equip" = "ВЫБРАТЬ";
+"shop_unlock" = "КУПИТЬ";
+
+"upgrade_0_name" = "Тотем удачи лавы";
+"upgrade_0_desc" = "Ускоряет заполнение шкалы извержения вулкана";
+"upgrade_1_name" = "Хранилище магмы";
+"upgrade_1_desc" = "Увеличивает бесплатное пополнение на +500 монет за уровень";
+"upgrade_2_name" = "Выносливость экспедиции";
+"upgrade_2_desc" = "Даёт +2 дополнительных спина на каждом уровне кампании";
+"upgrade_3_name" = "Мудрость вулкана";
+"upgrade_3_desc" = "Увеличивает получаемый опыт ранга на +10% за уровень";
+
+"cosmetic_0_name" = "Классическая магма";
+"cosmetic_1_name" = "Багровый обсидиан";
+"cosmetic_2_name" = "Сапфировая кальдера";
+"cosmetic_3_name" = "Аметистовое ядро";
+"cosmetic_4_name" = "Солнечная кузница";
+"cosmetic_5_name" = "Имперский вулкан";
+
+/* Таблицы вероятностей и симулятор */
+"prob_title" = "ТАБЛИЦЫ ВЕРОЯТНОСТЕЙ";
+"prob_subtitle" = "Полная прозрачность математики ядра VolcanixCore";
+"prob_tab_tables" = "ШАНСЫ И ВЫПЛАТЫ";
+"prob_tab_stats" = "СТАТИСТИКА";
+"prob_tab_sim" = "СИМУЛЯТОР 1000";
+"prob_rtp_label" = "Теоретический RTP";
+"prob_grid_label" = "Поле барабанов";
+"prob_respins_label" = "Респины Hold & Win";
+"prob_mid_trigger" = "Шанс 3 символов в центре";
+"prob_ultra_chance" = "Шанс Ультра-бонуса";
+"prob_volc_bonus" = "Множители вулкана (Бонус/Ультра)";
+"prob_col_symbol" = "Символ";
+"prob_col_base" = "База";
+"prob_col_bonus" = "Бонус";
+"prob_col_ultra" = "Ультра";
+"prob_section_jackpots" = "Фиксированные джекпоты";
+"prob_section_symbols" = "Вероятность выпадения символов (%)";
+"prob_section_coins" = "Распределение номиналов монет";
+"prob_section_strikes" = "Удары множителей вулкана (1–9)";
+"prob_jp_full_grid" = "Все 9 ячеек";
+"prob_jp_symbol" = "Бонусный символ";
+
+"stats_spins" = "Всего спинов";
+"stats_wagered" = "Поставлено (вирт.)";
+"stats_won" = "Выиграно (вирт.)";
+"stats_actual_rtp" = "Факт. возврат";
+"stats_bonuses" = "Бонус / Ультра игры";
+"stats_grands" = "Гранд-джекпоты";
+"stats_best_win" = "Лучший выигрыш";
+"stats_refills" = "Бесплатных пополнений";
+
+"sim_desc" = "Запусти 1 000 мгновенных виртуальных спинов по текущей ставке, чтобы увидеть реальную дисперсию слотов и преимущество математики на дистанции.";
+"sim_run_btn" = "СИМУЛИРОВАТЬ 1 000 СПИНОВ";
+"sim_running" = "Симуляция в Rust-ядре...";
+"sim_result_rtp" = "Возврат симуляции";
+
+/* Правила */
+"rules_title" = "ПРАВИЛА COIN VOLCANO";
+"rules_1" = "• Слот 3×3 Hold & Win: обычные спины заряжают шкалу вулкана и ловят 3 символа в среднем ряду.";
+"rules_2" = "• Липкие монеты (5x–9x) остаются на поле до запуска бонуса (смена ставки их сбрасывает).";
+"rules_3" = "• Бонус даёт 3 респина. Каждый новый символ фиксируется и сбрасывает счётчик обратно до 3.";
+"rules_4" = "• Множители вулкана стреляют 1–9 шарами лавы по случайным ячейкам (+1x). Ультра-бонус гарантирует их на старте!";
+"rules_5" = "• Coin Collect собирает все видимые монеты и джекпоты. Mystery открываются в конце. Все 9 ячеек дают GRAND 500x!";
+"rules_close" = "ЗАКРЫТЬ";
+
+/* Настройки */
+"settings_title" = "НАСТРОЙКИ И ИНФО";
+"settings_language" = "Язык интерфейса";
+"settings_audio" = "Звук и вибрация";
+"settings_sound" = "Звуковые эффекты";
+"settings_haptics" = "Тактильный отклик";
+"settings_legal" = "Правовая информация";
+"settings_privacy" = "Политика конфиденциальности";
+"settings_support" = "Служба поддержки";
+"settings_view_disclaimer" = "Предупреждение об ответственной игре";
+"settings_reset" = "Сбросить прогресс";
+"settings_reset_confirm_title" = "Сбросить весь прогресс?";
+"settings_reset_confirm_body" = "Виртуальные монеты, уровни, ранг и улучшения вернутся к начальным значениям.";
+"settings_reset_confirm_btn" = "Сбросить";
+"settings_cancel" = "Отмена";
+"settings_early_access_footer" = "Volcanix Coins • Ранний доступ • Только виртуальные монеты • 18+";
+
+/* Уведомления-тосты */
+"toast_sticky_cleared" = "Ставка изменена — липкие монеты сброшены";
+"toast_need_coins" = "Недостаточно монет — нажмите + МОНЕТЫ!";
+"toast_grand_jackpot" = "GRAND ДЖЕКПОТ 500x! +%@ МОНЕТ!";
+"toast_ultra_bonus" = "УЛЬТРА БОНУС! Гарантированные множители лавы!";
+"toast_bonus_triggered" = "БОНУС HOLD & WIN! 3 респина!";
+"toast_bonus_win" = "БОНУС ЗАВЕРШЁН! +%@ МОНЕТ!";
+"toast_coin_collect" = "COIN COLLECT собрал все значения на поле!";
+"toast_rank_up" = "НОВЫЙ РАНГ! Вы достигли ранга %d!";
+"toast_refill_claimed" = "Получено +%@ виртуальных монет!";
+"toast_progress_reset" = "Прогресс сброшен к начальному состоянию";

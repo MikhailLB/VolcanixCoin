@@ -1,0 +1,4 @@
+module VolcanixCore {
+    header "volcanix_core.h"
+    export *
+}

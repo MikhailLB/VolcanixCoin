@@ -1,0 +1,187 @@
+/* Volcanix Coins - English (Primary) */
+
+"loading_status" = "Igniting Volcanic Reels...";
+"loading_subtitle" = "Volcanic Slots & Coin Rewards";
+
+/* Early Access & Responsible Gaming Disclaimer */
+"disclaimer_badge" = "EARLY ACCESS • 18+ SIMULATOR";
+"disclaimer_title" = "Important Safety & Responsible Gaming Notice";
+"disclaimer_point_1_title" = "Real Gambling Is Harmful";
+"disclaimer_point_1_body" = "Real-money gambling carries severe financial and psychological risks, can lead to addiction, and should never be viewed as a way to earn income.";
+"disclaimer_point_2_title" = "Anti-Addiction Virtual Simulator";
+"disclaimer_point_2_body" = "Volcanix Coins is a safe, 100% virtual coin simulator created to help people curb urges for real-money gambling. All coins, jackpots, and rewards have zero real-world monetary value. No real-money bets, cash prizes, or withdrawals exist.";
+"disclaimer_point_3_title" = "Early Access Build";
+"disclaimer_point_3_body" = "This game is currently in Early Access. Balance parameters, progression levels, and visual features are actively being refined based on player feedback.";
+"disclaimer_checkbox" = "I am 18+ years old and understand this is a free virtual coin simulator with no real-money gambling.";
+"disclaimer_accept_btn" = "I Understand & Continue";
+
+/* Main Menu */
+"menu_play_levels" = "EXPEDITION LEVELS";
+"menu_free_play" = "FREE VOLCANO";
+"menu_shop" = "COIN SHOP";
+"menu_odds" = "ODDS & MATH";
+"menu_settings" = "SETTINGS";
+"menu_rank_format" = "RANK %d / %d";
+"menu_virtual_only" = "VIRTUAL COINS ONLY • 18+ SIMULATOR";
+
+/* Levels Map (20 Levels) */
+"levels_title" = "VOLCANIC EXPEDITION";
+"levels_subtitle" = "Complete all 20 volcanic coin challenges";
+"levels_goal_format" = "Goal: %@";
+"levels_spins_format" = "%d spins";
+"levels_reward_format" = "+%@ reward";
+"levels_completed_badge" = "CLEARED";
+"levels_locked_badge" = "LOCKED";
+"levels_back" = "MENU";
+
+/* Slot Game (1-to-1 Coin Volcano) */
+"game_level_tag" = "LVL %d";
+"game_free_tag" = "FREE";
+"game_goal_label" = "GOAL";
+"game_spins_label" = "SPINS";
+"game_bet_label" = "BET";
+"game_win_label" = "WIN";
+"game_balance_label" = "COINS";
+"game_spin_btn" = "SPIN";
+"game_respin_btn" = "RESPIN";
+"game_auto_btn" = "AUTO";
+"game_buy_bonus" = "BUY BONUS";
+"game_buy_ultra" = "ULTRA BONUS";
+"game_bonus_banner" = "HOLD & WIN BONUS";
+"game_ultra_banner" = "ULTRA VOLCANO BONUS";
+"game_respins_left" = "RESPINS: %d";
+"game_volcano_meter" = "VOLCANO METER";
+"game_middle_row_hint" = "3 symbols on middle row trigger Hold & Win Bonus";
+"game_refill_btn" = "+ FREE COINS";
+"game_rules_btn" = "RULES";
+"splash_mult_hint" = "Multiplier Cells";
+"splash_tap_to_start" = "TAP ANYWHERE TO START!";
+"game_total_win" = "TOTAL WIN";
+
+/* Symbols & Jackpots */
+"sym_empty" = "Blank Tile";
+"sym_gold_coin" = "Gold Coin (1x–4x)";
+"sym_sticky_coin" = "Sticky Coin (5x–9x)";
+"sym_mini_jackpot" = "MINI Jackpot (10x)";
+"sym_minor_jackpot" = "MINOR Jackpot (20x)";
+"sym_major_jackpot" = "MAJOR Jackpot (50x)";
+"sym_grand_jackpot" = "GRAND Jackpot (500x)";
+"sym_mystery" = "Mystery Symbol";
+"sym_mystery_jackpot" = "Mystery Jackpot";
+"sym_coin_collect" = "Coin Collect";
+
+/* Level Overlays */
+"overlay_goal_reached" = "Goal Reached: %@ Coins";
+"overlay_reward_earned" = "Level Reward: +%@ Coins";
+"overlay_goal_missed" = "Collected %@ / %@ Coins";
+"overlay_next_level" = "NEXT LEVEL";
+"overlay_restart" = "RESTART";
+"overlay_menu" = "MENU";
+"overlay_all_cleared" = "ALL 20 LEVELS CLEARED!";
+
+/* Shop (Virtual Coins Only) */
+"shop_title" = "VOLCANIC SHOP";
+"shop_subtitle" = "Spend won virtual coins only — zero real money";
+"shop_tab_upgrades" = "UPGRADES (20 LVL)";
+"shop_tab_themes" = "THEMES";
+"shop_vault_title" = "Free Virtual Coin Vault";
+"shop_vault_desc" = "Running low? Claim free virtual coins anytime to keep practicing safely.";
+"shop_vault_claim" = "CLAIM +%@";
+"shop_tier_format" = "Lv. %d / %d";
+"shop_maxed" = "MAX LEVEL";
+"shop_buy_btn" = "UPGRADE";
+"shop_owned" = "OWNED";
+"shop_equipped" = "EQUIPPED";
+"shop_equip" = "EQUIP";
+"shop_unlock" = "UNLOCK";
+
+"upgrade_0_name" = "Lava Luck Totem";
+"upgrade_0_desc" = "Reduces symbols needed to erupt the Volcano Meter";
+"upgrade_1_name" = "Magma Coin Vault";
+"upgrade_1_desc" = "Increases Free Virtual Coin Refill by +500 per level";
+"upgrade_2_name" = "Expedition Stamina";
+"upgrade_2_desc" = "Grants +2 extra challenge spins on every Campaign Level";
+"upgrade_3_name" = "Volcanic Wisdom";
+"upgrade_3_desc" = "Boosts Rank XP gain by +10% per level";
+
+"cosmetic_0_name" = "Classic Magma";
+"cosmetic_1_name" = "Crimson Obsidian";
+"cosmetic_2_name" = "Sapphire Caldera";
+"cosmetic_3_name" = "Amethyst Core";
+"cosmetic_4_name" = "Solar Gold Forge";
+"cosmetic_5_name" = "Imperial Volcano";
+
+/* Probability Tables & Educational Simulator */
+"prob_title" = "ODDS & PROBABILITY TABLES";
+"prob_subtitle" = "Full mathematical transparency powered by VolcanixCore";
+"prob_tab_tables" = "PAYTABLE & ODDS";
+"prob_tab_stats" = "SESSION AUDIT";
+"prob_tab_sim" = "1,000 SPIN SIM";
+"prob_rtp_label" = "Theoretical RTP";
+"prob_grid_label" = "Reel Grid";
+"prob_respins_label" = "Hold & Win Respins";
+"prob_mid_trigger" = "Middle-Row Natural Trigger";
+"prob_ultra_chance" = "Ultra Bonus Upgrade Chance";
+"prob_volc_bonus" = "Volcano Mults (Bonus / Ultra)";
+"prob_col_symbol" = "Symbol";
+"prob_col_base" = "Base";
+"prob_col_bonus" = "Bonus";
+"prob_col_ultra" = "Ultra";
+"prob_section_jackpots" = "Fixed Jackpot Multipliers";
+"prob_section_symbols" = "Symbol Drop Probabilities (%)";
+"prob_section_coins" = "Coin Value Distributions";
+"prob_section_strikes" = "Volcano Multiplier Strikes (1–9)";
+"prob_jp_full_grid" = "Fill all 9 cells";
+"prob_jp_symbol" = "Bonus symbol";
+
+"stats_spins" = "Total Spins";
+"stats_wagered" = "Virtual Wagered";
+"stats_won" = "Virtual Won";
+"stats_actual_rtp" = "Session Return";
+"stats_bonuses" = "Bonus / Ultra Games";
+"stats_grands" = "Grand Jackpots";
+"stats_best_win" = "Biggest Win";
+"stats_refills" = "Free Refills Used";
+
+"sim_desc" = "Run 1,000 instant virtual spins at your current bet to observe real slot variance and why house edge favors the machine long-term.";
+"sim_run_btn" = "SIMULATE 1,000 SPINS";
+"sim_running" = "Simulating in Rust Core...";
+"sim_result_rtp" = "Simulated Return";
+
+/* Rules Sheet */
+"rules_title" = "HOW COIN VOLCANO WORKS";
+"rules_1" = "• 3×3 Hold & Win slot: Base spins charge the Volcano Meter and aim to land 3 symbols across the middle row.";
+"rules_2" = "• Sticky Coins (5x–9x) remain locked on the board until the Bonus Game triggers (changing bet clears them).";
+"rules_3" = "• Bonus Game starts with 3 Respins. Every new symbol locks and resets Respins to 3.";
+"rules_4" = "• Volcano Multipliers erupt 1–9 lava balls onto random cells (+1x each). Ultra Bonus guarantees them on start and can re-trigger!";
+"rules_5" = "• Coin Collect gathers all visible coin & jackpot values. Mystery symbols transform at round end. Fill all 9 cells to win the 500x GRAND Jackpot!";
+"rules_close" = "CLOSE";
+
+/* Settings */
+"settings_title" = "SETTINGS & INFO";
+"settings_language" = "Language";
+"settings_audio" = "Audio & Haptics";
+"settings_sound" = "Volcanic Sound Effects";
+"settings_haptics" = "Tactile Haptics";
+"settings_legal" = "Legal & Responsible Gaming";
+"settings_privacy" = "Privacy Policy";
+"settings_support" = "Support Center";
+"settings_view_disclaimer" = "Read Responsible Gaming Notice";
+"settings_reset" = "Reset Virtual Progress";
+"settings_reset_confirm_title" = "Reset All Progress?";
+"settings_reset_confirm_body" = "This resets virtual coins, levels, rank, and shop upgrades back to the beginning.";
+"settings_reset_confirm_btn" = "Reset";
+"settings_cancel" = "Cancel";
+"settings_early_access_footer" = "Volcanix Coins • Early Access Simulator • Virtual Coins Only • 18+";
+
+/* Toasts */
+"toast_sticky_cleared" = "Bet changed — Sticky Coins cleared";
+"toast_need_coins" = "Not enough virtual coins — tap + FREE COINS!";
+"toast_grand_jackpot" = "GRAND JACKPOT 500x! +%@ COINS!";
+"toast_ultra_bonus" = "ULTRA BONUS! Guaranteed Volcano Multipliers!";
+"toast_bonus_triggered" = "HOLD & WIN BONUS! 3 Respins!";
+"toast_bonus_win" = "BONUS COMPLETE! +%@ COINS!";
+"toast_coin_collect" = "COIN COLLECT gathered all visible values!";
+"toast_rank_up" = "RANK UP! You reached Rank %d!";
+"toast_refill_claimed" = "Free Vault Claimed: +%@ Virtual Coins!";
+"toast_progress_reset" = "Progress reset to starting balance";

@@ -1,0 +1,187 @@
+/* Volcanix Coins - Deutsch */
+
+"loading_status" = "Vulkanische Walzen werden gezündet...";
+"loading_subtitle" = "Volcanic Slots & Coin Rewards";
+
+/* Hinweis zu Early Access & Verantwortungsvollem Spielen */
+"disclaimer_badge" = "EARLY ACCESS • 18+ SIMULATOR";
+"disclaimer_title" = "Wichtiger Hinweis zu Verantwortungsvollem Spielen";
+"disclaimer_point_1_title" = "Echtes Glücksspiel ist schädlich";
+"disclaimer_point_1_body" = "Glücksspiel um echtes Geld birgt erhebliche finanzielle und psychische Risiken, kann süchtig machen und ist niemals eine Einkommensquelle.";
+"disclaimer_point_2_title" = "Virtueller Simulator gegen Spielsucht";
+"disclaimer_point_2_body" = "Volcanix Coins ist ein sicherer, zu 100 % virtueller Münz-Simulator, der helfen soll, den Drang nach echtem Glücksspiel zu überwinden. Alle Münzen und Jackpots haben keinen Geldwert. Keine Echtgeldeinsätze, keine Auszahlungen.";
+"disclaimer_point_3_title" = "Early-Access-Version";
+"disclaimer_point_3_body" = "Dieses Spiel befindet sich im Early Access. Balance, Stufen und Effekte werden fortlaufend optimiert.";
+"disclaimer_checkbox" = "Ich bin mindestens 18 Jahre alt und verstehe, dass dies ein kostenloser virtueller Simulator ohne Echtgeld ist.";
+"disclaimer_accept_btn" = "Verstanden & Weiter";
+
+/* Hauptmenü */
+"menu_play_levels" = "20 LEVEL";
+"menu_free_play" = "FREIES SPIEL";
+"menu_shop" = "SHOP";
+"menu_odds" = "WAHRSCHEINLICHKEITEN";
+"menu_settings" = "EINSTELLUNGEN";
+"menu_rank_format" = "RANG %d / %d";
+"menu_virtual_only" = "NUR VIRTUELLE MÜNZEN • 18+";
+
+/* 20-Level-Karte */
+"levels_title" = "VULKAN-EXPEDITION";
+"levels_subtitle" = "Meistere alle 20 Vulkan-Herausforderungen";
+"levels_goal_format" = "Ziel: %@";
+"levels_spins_format" = "%d Drehungen";
+"levels_reward_format" = "+%@ Bonus";
+"levels_completed_badge" = "GESCHAFFT";
+"levels_locked_badge" = "GESPERRT";
+"levels_back" = "MENÜ";
+
+/* Slot Coin Volcano */
+"game_level_tag" = "LVL %d";
+"game_free_tag" = "FREI";
+"game_goal_label" = "ZIEL";
+"game_spins_label" = "SPINS";
+"game_bet_label" = "EINSATZ";
+"game_win_label" = "GEWINN";
+"game_balance_label" = "MÜNZEN";
+"game_spin_btn" = "DREHEN";
+"game_respin_btn" = "RESPIN";
+"game_auto_btn" = "AUTO";
+"game_buy_bonus" = "BONUS KAUFEN";
+"game_buy_ultra" = "ULTRA BONUS";
+"game_bonus_banner" = "HOLD & WIN BONUS";
+"game_ultra_banner" = "ULTRA VULKAN BONUS";
+"game_respins_left" = "RESPINS: %d";
+"game_volcano_meter" = "VULKAN-ANZEIGE";
+"game_middle_row_hint" = "3 Symbole in der mittleren Reihe starten den Hold & Win Bonus";
+"game_refill_btn" = "+ MÜNZEN";
+"game_rules_btn" = "REGELN";
+"splash_mult_hint" = "Multiplikator-Felder";
+"splash_tap_to_start" = "ZUM STARTEN IRGENDWO TIPPEN!";
+"game_total_win" = "GESAMTGEWINN";
+
+/* Symbole & Jackpots */
+"sym_empty" = "Leeres Feld";
+"sym_gold_coin" = "Goldmünze (1x–4x)";
+"sym_sticky_coin" = "Sticky-Münze (5x–9x)";
+"sym_mini_jackpot" = "MINI Jackpot (10x)";
+"sym_minor_jackpot" = "MINOR Jackpot (20x)";
+"sym_major_jackpot" = "MAJOR Jackpot (50x)";
+"sym_grand_jackpot" = "GRAND Jackpot (500x)";
+"sym_mystery" = "Mystery-Symbol";
+"sym_mystery_jackpot" = "Mystery-Jackpot";
+"sym_coin_collect" = "Münzsammler (Collect)";
+
+/* Level-Overlays */
+"overlay_goal_reached" = "Ziel erreicht: %@ Münzen";
+"overlay_reward_earned" = "Level-Belohnung: +%@ Münzen";
+"overlay_goal_missed" = "Gesammelt: %@ / %@ Münzen";
+"overlay_next_level" = "NÄCHSTES";
+"overlay_restart" = "NEUSTART";
+"overlay_menu" = "MENÜ";
+"overlay_all_cleared" = "ALLE 20 LEVEL GESCHAFFT!";
+
+/* Shop */
+"shop_title" = "VULKAN-SHOP";
+"shop_subtitle" = "Nur mit gewonnenen virtuellen Münzen — kein Echtgeld";
+"shop_tab_upgrades" = "UPGRADES (20 ST.)";
+"shop_tab_themes" = "DESIGNS";
+"shop_vault_title" = "Kostenloser Münz-Tresor";
+"shop_vault_desc" = "Wenig Münzen? Hol dir jederzeit kostenlose virtuelle Münzen.";
+"shop_vault_claim" = "HOLEN +%@";
+"shop_tier_format" = "St. %d / %d";
+"shop_maxed" = "MAX. STUFE";
+"shop_buy_btn" = "AUSBAUEN";
+"shop_owned" = "BESITZ";
+"shop_equipped" = "AKTIV";
+"shop_equip" = "WÄHLEN";
+"shop_unlock" = "FREISCHALTEN";
+
+"upgrade_0_name" = "Lava-Glückstotem";
+"upgrade_0_desc" = "Verkürzt das Aufladen der Vulkan-Anzeige";
+"upgrade_1_name" = "Magma-Tresor";
+"upgrade_1_desc" = "Erhöht kostenlose Nachfüllungen um +500 pro Stufe";
+"upgrade_2_name" = "Expeditions-Ausdauer";
+"upgrade_2_desc" = "Gewährt +2 Extra-Spins pro Kampagnen-Level";
+"upgrade_3_name" = "Vulkan-Weisheit";
+"upgrade_3_desc" = "Erhöht Rang-XP um +10 % pro Stufe";
+
+"cosmetic_0_name" = "Klassisches Magma";
+"cosmetic_1_name" = "Karmin-Obsidian";
+"cosmetic_2_name" = "Saphir-Caldera";
+"cosmetic_3_name" = "Amethyst-Kern";
+"cosmetic_4_name" = "Sonnengold-Schmiede";
+"cosmetic_5_name" = "Kaiser-Vulkan";
+
+/* Wahrscheinlichkeiten & Simulator */
+"prob_title" = "WAHRSCHEINLICHKEITEN";
+"prob_subtitle" = "Volle mathematische Transparenz durch VolcanixCore";
+"prob_tab_tables" = "QUOTEN & TABELLEN";
+"prob_tab_stats" = "STATISTIK";
+"prob_tab_sim" = "1.000-SPIN-SIM";
+"prob_rtp_label" = "Theoretischer RTP";
+"prob_grid_label" = "Walzenraster";
+"prob_respins_label" = "Hold & Win Respins";
+"prob_mid_trigger" = "Auslöser mittlere Reihe";
+"prob_ultra_chance" = "Ultra-Bonus-Chance";
+"prob_volc_bonus" = "Vulkan-Mult. (Bonus / Ultra)";
+"prob_col_symbol" = "Symbol";
+"prob_col_base" = "Basis";
+"prob_col_bonus" = "Bonus";
+"prob_col_ultra" = "Ultra";
+"prob_section_jackpots" = "Feste Jackpot-Multiplikatoren";
+"prob_section_symbols" = "Symbol-Wahrscheinlichkeiten (%)";
+"prob_section_coins" = "Münzwert-Verteilung";
+"prob_section_strikes" = "Vulkan-Multiplikator-Treffer (1–9)";
+"prob_jp_full_grid" = "Alle 9 Felder voll";
+"prob_jp_symbol" = "Bonussymbol";
+
+"stats_spins" = "Drehungen gesamt";
+"stats_wagered" = "Virt. Einsatz";
+"stats_won" = "Virt. Gewinn";
+"stats_actual_rtp" = "Sitzungs-Rücklauf";
+"stats_bonuses" = "Bonus / Ultra Spiele";
+"stats_grands" = "Grand Jackpots";
+"stats_best_win" = "Höchster Gewinn";
+"stats_refills" = "Gratis-Nachfüllungen";
+
+"sim_desc" = "Starte 1.000 sofortige virtuelle Drehungen mit deinem Einsatz, um reale Varianz und den langfristigen Hausvorteil zu verstehen.";
+"sim_run_btn" = "1.000 SPINS SIMULIEREN";
+"sim_running" = "Simuliere im Rust-Kern...";
+"sim_result_rtp" = "Simulierter Rücklauf";
+
+/* Regeln */
+"rules_title" = "SO FUNKTIONIERT COIN VOLCANO";
+"rules_1" = "• 3×3 Hold & Win Slot: 3 Symbole in der mittleren Reihe oder eine volle Vulkan-Anzeige starten den Bonus.";
+"rules_2" = "• Sticky-Münzen (5x–9x) bleiben bis zum Bonus haften (Einsatzwechsel entfernt sie).";
+"rules_3" = "• Der Bonus startet mit 3 Respins. Jedes neue Symbol setzt den Zähler auf 3 zurück.";
+"rules_4" = "• Vulkan-Multiplikatoren feuern 1–9 Lavabälle (+1x). Ultra Bonus garantiert sie sofort zum Start!";
+"rules_5" = "• Collect sammelt alle sichtbaren Werte. Alle 9 Felder voll = 500x GRAND Jackpot!";
+"rules_close" = "SCHLIESSEN";
+
+/* Einstellungen */
+"settings_title" = "EINSTELLUNGEN & INFO";
+"settings_language" = "Sprache";
+"settings_audio" = "Ton & Haptik";
+"settings_sound" = "Vulkan-Soundeffekte";
+"settings_haptics" = "Haptisches Feedback";
+"settings_legal" = "Rechtliches & Spielerschutz";
+"settings_privacy" = "Datenschutzerklärung";
+"settings_support" = "Support-Center";
+"settings_view_disclaimer" = "Spielerschutz-Hinweis lesen";
+"settings_reset" = "Virtuellen Fortschritt zurücksetzen";
+"settings_reset_confirm_title" = "Fortschritt zurücksetzen?";
+"settings_reset_confirm_body" = "Virtuelle Münzen, Level, Rang und Upgrades werden zurückgesetzt.";
+"settings_reset_confirm_btn" = "Zurücksetzen";
+"settings_cancel" = "Abbrechen";
+"settings_early_access_footer" = "Volcanix Coins • Early Access • Nur virtuelle Münzen • 18+";
+
+/* Hinweise */
+"toast_sticky_cleared" = "Einsatz geändert — Sticky-Münzen entfernt";
+"toast_need_coins" = "Zu wenig Münzen — tippe auf + MÜNZEN!";
+"toast_grand_jackpot" = "GRAND JACKPOT 500x! +%@ MÜNZEN!";
+"toast_ultra_bonus" = "ULTRA BONUS! Garantierte Vulkan-Multiplikatoren!";
+"toast_bonus_triggered" = "HOLD & WIN BONUS! 3 Respins!";
+"toast_bonus_win" = "BONUS BEENDET! +%@ MÜNZEN!";
+"toast_coin_collect" = "COIN COLLECT hat alle Werte eingesammelt!";
+"toast_rank_up" = "RANGAUFSTIEG! Rang %d erreicht!";
+"toast_refill_claimed" = "Tresor abgeholt: +%@ virtuelle Münzen!";
+"toast_progress_reset" = "Fortschritt zurückgesetzt";
